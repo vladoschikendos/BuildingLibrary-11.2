@@ -14,17 +14,7 @@ namespace BuildingTest
 
             Console.WriteLine($"Созданы здания: {id1}, {id2}");
 
-            Building b1 = Creator.GetBuild(id1);
-            if (b1 != null)
-            {
-                Console.WriteLine($"Данные здания №{id1}: {b1}");
-                Console.WriteLine($"Высота этажа: {b1.GetFloorHeight()}м");
-            }
-            Building b2 = Creator.GetBuild(id2);
-            if (b2 != null)
-            {
-                Console.WriteLine($"\nДанные здания №{id2}: {b2}");
-            }
+            Creator.PrintAll();
 
             Console.WriteLine($"\nУдаление здания №{id2}...");
             Creator.DeleteBuild(id2);
