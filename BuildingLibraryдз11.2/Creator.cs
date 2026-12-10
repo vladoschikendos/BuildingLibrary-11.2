@@ -37,5 +37,13 @@ namespace BuildingLibrary
             }
             return false;
         }
+        public static void PrintAll()
+        {
+            Console.WriteLine($"\n--- Всего зданий: {_buildings.Count} ---");
+            foreach (DictionaryEntry entry in _buildings)
+            {
+                Console.WriteLine(entry.Value);
+            }
+        }
     }
 }

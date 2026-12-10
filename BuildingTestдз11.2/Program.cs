@@ -28,7 +28,7 @@ namespace BuildingTest
 
             Console.WriteLine($"\nУдаление здания №{id2}...");
             Creator.DeleteBuild(id2);
-
+            Creator.PrintAll();
             Console.ReadKey();
         }
     }
